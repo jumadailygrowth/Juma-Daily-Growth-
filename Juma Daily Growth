@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juma Daily Growth</title>
+<meta name="description" content="Build Wealth. Grow Daily. Impact Lives. Online Business, Agriculture, Digital Skills & Youth Mentorship.">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-white shadow-md z-50">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-green-600">Juma Daily Growth</h1>
+
+    <div class="hidden md:flex space-x-6">
+      <a href="#home" class="hover:text-green-600">Home</a>
+      <a href="#about" class="hover:text-green-600">About</a>
+      <a href="#programs" class="hover:text-green-600">Programs</a>
+      <a href="#mbs" class="hover:text-green-600">MBs Course</a>
+      <a href="#contact" class="hover:text-green-600">Contact</a>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-green-600 text-2xl">☰</button>
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4">
+    <a href="#home" class="block py-2">Home</a>
+    <a href="#about" class="block py-2">About</a>
+    <a href="#programs" class="block py-2">Programs</a>
+    <a href="#mbs" class="block py-2">MBs Course</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="pt-32 pb-20 bg-gradient-to-r from-green-500 to-blue-800 text-white text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">Build Wealth. Grow Daily. Impact Lives.</h2>
+    <p class="mb-8 text-lg">Helping youth master online business, agriculture and digital skills.</p>
+    <a href="#mbs" class="bg-white text-green-600 px-6 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition">Join MBs Course</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6 text-green-600">About Juma</h3>
+    <p class="max-w-3xl mx-auto mb-8">
+      Juma Ekaya is an entrepreneur, agriculture enthusiast and youth mentor passionate about helping young people escape poverty through business, farming and digital skills.
+    </p>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-green-600">Our Programs</h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h4 class="text-xl font-bold mb-3">MBs Business Course</h4>
+        <p>Learn affiliate marketing and online income systems.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h4 class="text-xl font-bold mb-3">Agriculture Training</h4>
+        <p>Profitable crop farming and agribusiness skills.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h4 class="text-xl font-bold mb-3">Digital Skills</h4>
+        <p>Content creation, marketing and website building.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MBS COURSE -->
+<section id="mbs" class="py-20">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6 text-green-600">MBs Business Mastery Course</h3>
+    <p class="mb-8">Learn how to build real online income systems from scratch.</p>
+
+    <ul class="mb-8 space-y-3">
+      <li>✔ Affiliate Marketing</li>
+      <li>✔ Online Branding</li>
+      <li>✔ Digital Product Selling</li>
+      <li>✔ Income Automation</li>
+    </ul>
+
+    <a href="https://wa.me/254710203264" class="bg-green-600 text-white px-6 py-3 rounded-full shadow-lg hover:bg-green-700 transition">
+      Enroll via WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-gray-100">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6 text-green-600">Contact Us</h3>
+
+    <form id="contactForm" class="space-y-4">
+      <input type="text" id="name" placeholder="Your Name" class="w-full p-3 rounded border" required>
+      <input type="email" id="email" placeholder="Your Email" class="w-full p-3 rounded border" required>
+      <textarea id="message" placeholder="Your Message" class="w-full p-3 rounded border" required></textarea>
+      <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded-full hover:bg-green-700 transition">Send Message</button>
+    </form>
+
+    <p id="formMessage" class="mt-4 text-green-600 hidden">Message sent successfully!</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-blue-900 text-white text-center py-6">
+  <p>© 2026 Juma Daily Growth | Empowering Youth Through Business & Agriculture</p>
+</footer>
+
+<script>
+document.getElementById("menuBtn").addEventListener("click", function() {
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+});
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("formMessage").classList.remove("hidden");
+  this.reset();
+});
+</script>
+
+</body>
+</html>
